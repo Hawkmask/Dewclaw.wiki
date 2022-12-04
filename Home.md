@@ -4,7 +4,9 @@ Dewclaw is a nerve-impulse controlled prosthetic thumb that all can contribute t
 
 ## Map
 
-- [[Hardware|Hardware]]
+- Hardware
+  - Mechanical
+  - Electrical
 - [[Software|Software]]
 - Goals
 
