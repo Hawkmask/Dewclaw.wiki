@@ -1,6 +1,10 @@
 # Overview
 
-<img src=https://user-images.githubusercontent.com/114877916/207389423-08c9b08d-d265-4bc8-a71b-22251cab0b92.png alt=Dewclaw_V1 width="200" />
+<p align="center">
+
+![image](https://user-images.githubusercontent.com/114877916/207398389-a56ba5b6-df1e-4a8e-accc-690f8beaa249.png)
+
+</p>
 
 ***
 
