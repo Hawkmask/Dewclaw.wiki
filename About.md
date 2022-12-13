@@ -5,3 +5,9 @@ The Dewclaw project aims to improve current concepts by creating a relatively in
 
 ## Motivations for Continual Development
 For wearers with thumbs, the Dewclaw provides an interesting delve into the concept of human augmentation with extra, non-native limbs. Traditionally, it attaches to the side of the hand opposing the user’s thumb. For users who are missing their thumb, it can be placed as a replacement thumb. For those who have their thumb or who have been born lacking a thumb, the Dewclaw will open a door to the possibility of using an extra digit almost natively, which could later be expanded to other appendages. It will be interesting to see how the brain reacts to extra limbs that it was never designed to use.
+
+***
+
+<img src=https://user-images.githubusercontent.com/114877916/207392566-2c4a2fda-4f5e-483e-967f-3f2a7e6519e0.png alt=Obligatory_Orange_V1 width="200" />
+
+***
