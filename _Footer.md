@@ -1,0 +1,1 @@
+*Please do not sell the Dewclaw. The main aims of this project are to provide a cheap prosthetic and a gateway to research into human augmentation*
