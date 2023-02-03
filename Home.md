@@ -17,6 +17,6 @@ Also, when I made this, I was unaware if other projects were named Dewclaw. I re
   - [[Mechanical|Mechanical]]
   - [[Electrical|Electrical]]
 - [[Software|Software]]
-- Goals
+- [[Goals|Goals]]
 
 _____
