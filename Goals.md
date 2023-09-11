@@ -14,6 +14,10 @@ This section outlines the current goals for the project. Each overarching goal i
   - Consider adding calibration settings to customize limits based on the user's muscle signal strengths.
   - Add an intuitive UI for tuning different scaling and filtering factors
 
+- **Mechanical redesign**
+ - Redesign current pulley based system for better mechanical properties
+ - Investigate the feasibility of pneumatics vs. cost and function
+
 ## Goal 2: User Feedback
 
 - **Improve current synthetic skin**
