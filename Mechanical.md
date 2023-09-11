@@ -1,31 +1,47 @@
+Here's the reformatted mechanical overview for your GitHub project:
+
+# Mechanical Overview
+
+**Table of Contents**
+- [TL:DR](#tldr)
+- [Hand Mounted](#hand-mounted)
+  - [Backplate](#backplate)
+  - [Thumb Base](#thumb-base)
+  - [Finger](#finger)
+- [Arm Mounted](#arm-mounted)
+  - [Servos](#servos)
+  - [PTFE Tube](#ptfe-tube)
+
 ## TL:DR
 
-Two main subsystems, hand mounted and wrist. Hand has thumb (obviously) and sometimes sensing components. wrist has control interfaces such as motors and microcontrollers. 
+The mechanical system of the Dewclaw project consists of two main subsystems: the hand-mounted subsystem and the wrist-mounted subsystem. The hand-mounted subsystem includes the thumb and occasionally sensing components, while the wrist-mounted subsystem incorporates control interfaces like motors and microcontrollers.
 
 ## Hand Mounted
 
-- Backplate: goes on back go hand, secures thumb base to hand. connects to thumb base via three elastics
-- no other current functions. Can be used to hold flex resistor for controls if Nerve impulse amplifiers are unavailable
+### Backplate
+
+- Function: Secures the thumb base to the hand and connects to the thumb base via three elastics.
 
 ### Thumb Base
 
-- Has first joint to thumb and is held in place by backplate
-- Has port for PTFE tube which control lines guide through
-- base for two springs. adductor spring and final joint spring
+- Function: Forms the first joint to the thumb and is held in place by the backplate.
+- Features: Includes a port for the PTFE tube, which guides control lines through it.
+- Components: Houses the base for two springs - the adductor spring and the final joint spring.
 
 ### Finger
 
-- each segment has two wire guides on inner surface except for the tip. back side has springs or elastics
-- base knuckle is a universal joint, adductor spring connects to outside of base knuckle.
+- Structure: Each finger segment includes two wire guides on the inner surface, except for the tip.
+- Springs: The backside of each finger segment is equipped with springs.
+- Base Knuckle: The base knuckle is a universal joint, with the adductor spring connecting to the outside of the base knuckle.
 
 ## Arm Mounted
 
 ### Servos
 
-- mounted on wrist mount
-- has two half pulleys to control wires
+- Placement: Mounted on the wrist mount.
+- Components: Equipped with two half pulleys to control wires connected to the thumb.
 
-### Lovely PTFE Tube
+### PTFE Tube
 
-- guides the control lines
-- keeps distance constant from servo pulley to thumb so movement is unaffected by the position of the hand
+- Function: Guides the control lines, ensuring a constant distance from the servo pulleys to the thumb.
+- Benefit: Ensures that thumb movement remains unaffected by the position of the hand.
