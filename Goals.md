@@ -5,7 +5,7 @@ This section outlines the current goals for the project. Each overarching goal i
 1. **Investigate neuroelasticity for intuitive augmentation**
    - Examine the brain's response to using the additional thumb.
 
-## Goal 1: Utilize EMG for Thumb Control
+## Goal 1: Expand Current Thumb Capabilities
 
 - **Implement second DOF motor**
  - Locate another muscle pair that is both intuitive and has enough bandwidth to control thumb adduction
