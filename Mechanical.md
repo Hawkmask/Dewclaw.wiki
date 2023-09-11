@@ -1,5 +1,3 @@
-Here's the reformatted mechanical overview for your GitHub project:
-
 # Mechanical Overview
 
 **Table of Contents**
