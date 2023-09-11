@@ -52,9 +52,3 @@ The `loop()` function implements the training game logic:
 
 - You can adjust the scaling factors (`sc1` and `sc2`) and deadzones (`deadzone1` and `deadzone2`) to fit your preferences or the specific characteristics of your setup.
 - Modify the code to add further functionality or integrate with external devices.
-
-```cpp
-// Insert the program code here
-```
-
-Please ensure that you include any additional information or details specific to your use case when using this program.
