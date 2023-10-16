@@ -1,5 +1,7 @@
 # Dewclaw Prosthetic Thumb
 
+![DewclawV2](https://github.com/Hawkmask/Dewclaw/assets/114877916/ae3535aa-d9de-4c19-9d17-aaa13a102d0d)
+
 <p align="center">
   <img src="https://user-images.githubusercontent.com/114877916/207398389-a56ba5b6-df1e-4a8e-accc-690f8beaa249.png" alt="Dewclaw Logo">
 </p>
