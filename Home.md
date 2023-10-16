@@ -32,11 +32,10 @@ The Dewclaw project is composed of various subsystems, each playing a crucial ro
 
 ---
 
-**Join the Collaboration:** Dewclaw is a collaborative endeavor, and your feedback is valued. Whether you're interested in hardware, software, or contributing in other ways, your support is invaluable as we strive to empower individuals with advanced prosthetic technology.
 
-**Experience Haptic Feedback:** Unlike some other projects, Dewclaw incorporates haptic feedback to enhance the user's sensory experience and control.
+**Haptic Feedback:** Unlike some other projects, Dewclaw incorporates haptic feedback to enhance the user's sensory experience and control.
 
-**Empowerment through Nerve Impulses:** Dewclaw's nerve-impulse control system sets it apart, enabling users to command their prosthetic thumb with precision and ease.
+**Controlled Naturally:** Dewclaw's nerve-impulse control system sets it apart, enabling users to command their prosthetic thumb with precision and ease.
 
 **Adaptability to Other Prosthetics:**
 The Dewclaw project is not limited to just the development of an extra prosthetic thumb. The code and principles applied here are designed to be adaptable for use in various other prosthetics, including low cost replacement thumbs or fingers.
