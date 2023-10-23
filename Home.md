@@ -1,10 +1,10 @@
 # Dewclaw Prosthetic Thumb
 
-![DewclawV2](https://github.com/Hawkmask/Dewclaw/assets/114877916/ae3535aa-d9de-4c19-9d17-aaa13a102d0d)
+<img width="400" alt="Dewclaw V2" src=https://github.com/Hawkmask/Dewclaw/assets/114877916/ae3535aa-d9de-4c19-9d17-aaa13a102d0d>
 
 ---
 
-Welcome to the Dewclaw Prosthetic Thumb project, an innovative FOS initiative to develop a nerve-impulse controlled prosthetic thumb with haptic feedback. This project is driven by a passionate individual with a vision to create an accessible and superior prosthetic thumb that everyone can contribute to and benefit from.
+Welcome to the Dewclaw Prosthetic Thumb project, a FOS initiative to develop a nerve-impulse controlled prosthetic thumb with haptic feedback. This project is driven by a passionate individual with a vision to create an accessible and superior prosthetic thumb that everyone can contribute to and benefit from.
 
 ## About Dewclaw
 
