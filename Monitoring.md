@@ -1,0 +1,1 @@
+All monitoring is done through the serial plotter. If you need specific values, the serial monitor is also useful. See the Bioamp EXG pill documentation for more info on monitoring signals.
