@@ -1,6 +1,6 @@
 ## Sensors
 
-- [[Biome EXG Pill| https://github.com/upsidedownlabs/BioAmp-EXG-Pill]]
+- [[Bioamp EXG Pill| https://github.com/upsidedownlabs/BioAmp-EXG-Pill]]
   - An open source EXG device, used for capturing the signals for controlling the Dewclaw
 - Kapton FSC
   - A paper thin (well, construction paper) Kapton sensor capable of high resolution force sensing
