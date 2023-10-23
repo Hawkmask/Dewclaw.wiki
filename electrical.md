@@ -19,7 +19,7 @@
 
 The easiest implementation of Dewclaw uses an Arduino Nano. In contrast, the most compact version uses a custom Brain Board, which is basically a custom Arduino Nano (ATMega328P) with an integrated 7.2V 2A rail for the servos. 
 
-## Tinkered
+## Tinkercad
 
 <img width="785" alt="image" src="https://github.com/Hawkmask/Dewclaw/assets/114877916/a2219c02-60f0-42fd-bedc-02795fe68e94">
 
