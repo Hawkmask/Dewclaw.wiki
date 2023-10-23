@@ -22,18 +22,17 @@
 
 ### Usage
 
-- [**Running the Programs**](#running-the-programs)
-- [**Monitoring**](#monitoring)
+- [[Running The Programs| Running-the-Programs]]
+- [[Monitoring | Monitoring]]
 
 ### Customization
 
-- [**Adjusting Parameters**](#adjusting-parameters)
-- [**Extending Functionality**](#extending-functionality)
+- [[Adjusting Parameters | Adjusting-Parameters]]
 
 ### Additional Information
 
-- [**Troubleshooting**](#troubleshooting)
-- [**Safety Precautions**](#safety-precautions)
+- [[Troubleshooting | troubleshooting]]
+- [[Safety Precautions | Safety-Precautions]]
 
 ### Related Links
 
