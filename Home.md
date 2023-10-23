@@ -12,23 +12,23 @@ Welcome to the Dewclaw Prosthetic Thumb project, an innovative FOS initiative to
 
 ## About Dewclaw
 
+Dewclaw is a 2DoF prosthetic thumb controlled by EMG signals acquired from the users forearm (or any other place where one can get clean signals)
 
 
 ### Background
 
-When Dewclaw was conceived, there was limited information available on similar projects like "Third Thumb." While "Third Thumb" is an inspiring concept, Dewclaw aims to go a step further by providing comprehensive documentation, advanced nerve impulse controls, and haptic feedback features.
+When Dewclaw was conceived, there was limited information available on similar projects like "Third Thumb." While "Third Thumb" is an inspiring concept, Dewclaw aims to go a step further by providing documentation, advanced controls, and haptic feedback.
 
 ## Project Subsystems
 
 The Dewclaw project is composed of various subsystems, each playing a crucial role in achieving the vision:
 
 - **Hardware**
-  - [Mechanical](mechanical): Dive into the mechanical design and components that make Dewclaw a functional prosthetic.
-  - [Electrical](electrical): Learn about the electrical components and circuits responsible for precise control.
+  - [Mechanical](mechanical)
+  - [Electrical](electrical)
 
-- [Software](software): Explore the software that interfaces with the nervous system, enabling precise control and responsiveness.
-
-- [Goals](goals): Discover the project's milestones and objectives, and understand how you can contribute to making accessible prosthetics a reality.
+- [Software](software)
+- [Goals](goals)
 
 ---
 
