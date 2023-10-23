@@ -11,13 +11,14 @@
 
 ### Programs
 
-- [**Training Game for Dewclaw**](#training-game-for-dewclaw)
-- [**Dewclaw Differential Control Code**](#dewclaw-differential-control-code)
+- [[Training Game | Training-Game]]
+- [[Differential Control | Differential-Control]]
+- [[Direct Control | Direct-Control]]]
 
 ### Setup
 
-- [**Components**](#components)
-- [**Configuration**](#configuration)
+- [[Electrical | Electrical]]
+- [[Mechanical | Mechanical]]
 
 ### Usage
 
