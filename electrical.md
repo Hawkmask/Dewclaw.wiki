@@ -11,6 +11,7 @@
 
 - [[Savox 1261 High Voltage Micro Servo| https://www.savoxusa.com/collections/high-speed/products/sv1261mg-mini-digital-high-voltage-aluminum-case-servo-0-095-277-7-4v]]
   - Controls flexion and adduction
+  - **Note: default servo frequencies are incompatible with the Savox servos and will lead to jittering. See code for propper frequency**
 - [[Vibrating Mini Motor Disc | https://www.adafruit.com/product/1201]]
   - Used for haptic feedback from FSC
   - any brand will work; does not have to be bought from Arduino
