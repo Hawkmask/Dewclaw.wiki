@@ -1,0 +1,1 @@
+Depending on which circuit setup or version of the code you are running, parameters for gain can be modified using either the potentiometers in the circuit or by changing certain parameters at the top of the code. Tune these for the cleanest result for your specific Nerve Impulse signal
