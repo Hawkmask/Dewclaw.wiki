@@ -1,3 +1,12 @@
-# Sensors
+## Sensors
 
 - [[Biome EXG Pill| https://github.com/upsidedownlabs/BioAmp-EXG-Pill]]
+  - An open source EXG device, used for capturing the signals for controlling the Dewclaw
+- Kapton FSC
+  - A paper thin (well, construction paper) Kapton sensor capable of high resolution force sensing
+  - Parallel plate capacitor with Kapton as the dielectric
+  - Used in force sensing for feedback purposes
+
+## Motors
+
+- [[Savox 1261 High Voltage Micro Servo| https://www.savoxusa.com/collections/high-speed/products/sv1261mg-mini-digital-high-voltage-aluminum-case-servo-0-095-277-7-4v]]
