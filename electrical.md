@@ -13,4 +13,8 @@
   - Controls flexion and adduction
 - [[Vibrating Mini Motor Disc | https://www.adafruit.com/product/1201]]
   - Used for haptic feedback from FSC
-  - any brand will work, does not have to be bought from Arduino
+  - any brand will work; does not have to be bought from Arduino
+
+<img width="785" alt="image" src="https://github.com/Hawkmask/Dewclaw/assets/114877916/a2219c02-60f0-42fd-bedc-02795fe68e94">
+
+*Note: Two of the potentiometer in the diagram need to be replaced with the Bioamp EXG. An updated schematic will be uploaded when I have the time to draw one*
