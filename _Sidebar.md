@@ -13,7 +13,7 @@
 
 - [[Training Game | Training-Game]]
 - [[Differential Control | Differential-Control]]
-- [[Direct Control | Direct-Control]]]
+- [[Direct Control | Direct-Control]]
 
 ### Setup
 
