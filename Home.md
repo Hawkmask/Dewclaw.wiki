@@ -4,7 +4,7 @@
 
 ---
 
-Welcome to the Dewclaw Prosthetic Thumb project, a FOS initiative to develop a nerve-impulse controlled prosthetic thumb with haptic feedback. This project is driven by a passionate individual with a vision to create an accessible and superior prosthetic thumb that everyone can contribute to and benefit from.
+Welcome to the Dewclaw Prosthetic Thumb project, a FOS initiative to develop a nerve-impulse controlled prosthetic thumb with haptic feedback. This project is maintained by a singular individual with a goal to create accessible and extensible prosthetics that everyone can contribute to and benefit from.
 
 ## About Dewclaw
 
@@ -17,7 +17,7 @@ When Dewclaw was conceived, there was limited information available on similar p
 
 ## Project Subsystems
 
-The Dewclaw project is composed of various subsystems, each playing a crucial role in achieving the vision:
+The Dewclaw project is composed of various subsystems:
 
 - **Hardware**
   - [Mechanical](mechanical)
@@ -31,7 +31,7 @@ The Dewclaw project is composed of various subsystems, each playing a crucial ro
 
 **Haptic Feedback:** Unlike some other projects, Dewclaw incorporates haptic feedback to enhance the user's sensory experience and control.
 
-**Controlled Naturally:** Dewclaw's nerve-impulse control system sets it apart, enabling users to command their prosthetic thumb with precision and ease.
+**Controlled Naturally:** Dewclaw's sEMG system enables users to command the prosthetic thumb using muscles similar to any other finger.
 
 **Adaptability to Other Prosthetics:**
 The Dewclaw project is not limited to just the development of an extra prosthetic thumb. The code and principles applied here are designed to be adaptable for use in various other prosthetics, including low cost replacement thumbs or fingers.
